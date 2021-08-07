@@ -24,7 +24,7 @@
 
 #
 ### Configurable Server Settings
->All of the configurable server settings for Table BOT. Keep in mind that much of these settings are *defaults*, meaning they can be overridden by individual tablers. The defaults just allow for a better experience for those who don't want to manually override the factory defaults by including the specific parameters for each table every time.
+>All of the configurable server settings for Table BOT. Keep in mind that much of these settings are *defaults*, meaning they can be overridden by individual tablers. The defaults just allow for a better experience for those who don't want to manually override Table BOT's factory defaults by including the specific parameters for each table every time.
 
 ##### `IgnoreLargeTimes` 
 
