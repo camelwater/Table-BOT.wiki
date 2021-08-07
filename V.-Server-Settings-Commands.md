@@ -24,16 +24,18 @@
 
 #
 ### Configurable Server Settings
->All of the configurable server settings for Table BOT
+>All of the configurable server settings for Table BOT. Keep in mind that much of these settings are *defaults*, meaning they can be overridden by individual tablers. The defaults just allow for an better experience for those who don't want to manually override by including the specific parameters for each table every time.
 
 ##### `IgnoreLargeTimes` 
 
-Configure how/when tables in your server suppress large finish time warnings. For example, let's say you want to make tables in your server ignore large finish times only if they are 5v5 or 6v6 wars. By setting your `IgnoreLargeTimes` setting to `5v5+`, that is what would happen. Alternatively, let's say you want to only ignore large finish times for 3v3s. You would then set the setting to `3v3`. Currently, you are not able to have multiple setting values for this setting (such as just 2v2 and 3v3), but I will work on adding support for that.
+Configure how/when tables in your server suppress large finish time warnings. For example, let's say you want to make tables in your server ignore large finish times only if they are 5v5 or 6v6 wars. By setting your `IgnoreLargeTimes` setting to `5v5+`, that is what would happen. Alternatively, let's say you want to only ignore large finish times for 3v3s. You would then set the setting to `3v3`. And finally, you can even be very selective about which formats to suppress large finish time warnings for. By separating your setting value with commas you can add multiple different formats. To illustrate, `2v2, 5v5+` would ignore large finish time warnings for 2v2s, 5v5s, and 6v6s.
 
 **Setting values:** `Always, Never, FFA, FFA+, 2v2, 2v2+, 3v3, 3v3+, 4v4, 4v4+, 5v5, 5v5+, 6v6`
 
 #
 ##### `graph`
+
+Configure the default graph choice for tables in your server. I
 
 #
 ##### `style`
