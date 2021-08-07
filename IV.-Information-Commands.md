@@ -4,33 +4,49 @@
 ?players
 ```
 
+#
+
 ```
 ?pens
 ```
+
+#
 
 ```
 ?subs
 ```
 
+#
+
 ```
 ?dcs
 ```
+
+#
 
 ```
 ?allplayers
 ```
 
+#
+
 ```
 ?races
 ```
+
+#
 
 ```
 ?tabletext
 ```
 
+#
+
 ```
 ?raceresults (raceNum=last)
 ```
+
+#
 
 ```
 ?rxx
