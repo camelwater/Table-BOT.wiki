@@ -28,7 +28,7 @@
 
 ##### `IgnoreLargeTimes` 
 
-Configure how/when tables in your server suppress large finish time warnings. For example, let's say you want to make tables in your server ignore large finish times only if they are 5v5 or 6v6 wars. By setting your `IgnoreLargeTimes` setting to `5v5+`, that is what would happen. Alternatively, let's say you want to only ignore large finish times for 3v3s. You would then set the setting to `3v3`. And finally, you can even be very selective about which formats to suppress large finish time warnings for. By separating your setting value with commas you can add multiple different formats. To illustrate, `2v2, 5v5+` would ignore large finish time warnings for 2v2s, 5v5s, and 6v6s.
+Configure how/when tables in your server suppress large finish time warnings. For example, let's say you want to make tables in your server ignore large finish times only if they are 5v5 or 6v6 wars. By setting your `IgnoreLargeTimes` setting to `5v5+`, that is what would happen. Alternatively, let's say you want to only ignore large finish times for 3v3s. You would then set the setting to `3v3`. And finally, you can even be very selective about which formats to suppress large finish time warnings for: by separating your setting value with commas, you can include multiple different formats. To illustrate, `2v2, 5v5+` would ignore large finish time warnings for 2v2s, 5v5s, and 6v6s.
 
 **Setting values:** `Always, Never, FFA, FFA+, 2v2, 2v2+, 3v3, 3v3+, 4v4, 4v4+, 5v5, 5v5+, 6v6`
 
