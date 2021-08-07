@@ -20,3 +20,6 @@
 
 ```
 ?set [settingName] [value]
+```
+
+### Configurable Server Settings
