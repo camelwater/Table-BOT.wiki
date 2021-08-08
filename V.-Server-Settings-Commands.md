@@ -3,24 +3,32 @@
 ```
 ?prefixes
 ```
+Lists your server prefixes. Default server prefixes are `?` and `!`. Each server can have up to 5 custom prefixes excluding Table BOT's mention, which will always be a prefix and cannot be changed.
 
 #
 
 ```
-?prefix [set|add|remove] [prefix]
+?prefix [set|add|remove|reset] [prefix]
 ```
+ex. `?prefix add >` - adds `>` as a server prefix that Table BOT will respond to
+
+Set, add, and remove server prefixes with this command. `set` sets your server prefix to what you input, erasing all other prefixes. Essentially, use this if you want to quickly set only one prefix. `add` is pretty self-explanatory, you can add up to 5 custom prefixes. `remove` is also self-explanatory, but if you decide to remove all your prefixes, you must use Table BOT's mention as a prefix. `reset` resets your server prefixes to default (you do not have to provide the `prefix` parameter).
 
 #
 
 ```
 ?settings
 ```
+Displays your server's current settings.
 
 #
 
 ```
-?set [settingName] [value]
+?set [settingName|reset] [value]
 ```
+ex. `?set IgnoreLargeTimes FFA, 3v3, 5v5+` - sets the server setting `IgnoreLargeTimes` to `FFA, 3v3, 5v5, 6v6`
+
+Configures a specific server setting. Don't worry about case-sensitivity, settings are case-insensitive. The `reset` argument resets all server settings to default if no specific setting is provided after it. If a setting value is provided after it, then only that specific setting will be reset to default (ex. `?set reset` vs. `?set reset IgnoreLargeTimes`).
 
 #
 ### Configurable Server Settings
