@@ -46,7 +46,7 @@ Configure the default graph choice for tables in your server. The graph is attac
 #
 ##### `style`
 
-Configure your server's default table style (also called theme). Unfortunately, there is a limited selection of preset styles, but hopefully once https://gb2.hlorenzi.com is out of beta, there will be much greater opportunities for further customization.
+Configure your server's default table style (also called theme). Unfortunately, there is a limited selection of preset styles, but hopefully once https://gb2.hlorenzi.com/table is out of beta, there will be much greater opportunities for further customization.
 
 **Overridden in:** `?style`
 
