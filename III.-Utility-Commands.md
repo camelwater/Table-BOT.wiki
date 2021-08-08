@@ -93,7 +93,7 @@ ex.
 #
 
 ```
-?showlargetimes [yes/no]
+?showlargetimes [yes|no]
 ```
 ex.
 
