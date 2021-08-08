@@ -45,7 +45,7 @@ Configure how/when tables in your server suppress large finish time warnings. Fo
 #
 ##### `graph`
 
-Configure the default graph choice for tables in your server. The graph is attached as a footer on the table picture from https://gb.hlorenzi.com/table. note that the `Difference` setting will only apply to tables that have 2 teams. So if someone is tabling a 3v3 with 4 teams, the server's default graph setting of `Difference` will not apply.
+Configure the default graph choice for tables in your server. The graph is attached as a footer on the table picture from https://gb.hlorenzi.com/table. Note that the `Difference` setting will only apply to tables that have 2 teams. So if someone is tabling a 3v3 with 4 teams, the server's default graph setting of `Difference` will not apply.
 
 **Overridden in:** `?graph`
 
@@ -54,7 +54,7 @@ Configure the default graph choice for tables in your server. The graph is attac
 #
 ##### `style`
 
-Configure your server's default table style (also called theme). Unfortunately, there is a limited selection of preset styles, but hopefully once https://gb2.hlorenzi.com/table is out of beta, there will be much greater opportunities for further customization.
+Configure your server's default table style (also called theme). Unfortunately, currently you can only choose from a limited selection of preset styles, but hopefully once https://gb2.hlorenzi.com/table is out of beta, there will be much greater opportunities for further customization.
 
 **Overridden in:** `?style`
 
