@@ -31,7 +31,7 @@ ex. `?set IgnoreLargeTimes FFA, 3v3, 5v5+` - sets the server setting `IgnoreLarg
 Configures a specific server setting. Don't worry about case-sensitivity, settings are case-insensitive. The `reset` argument resets all server settings to default if no specific setting is provided after it. If a setting value is provided after it, then only that specific setting will be reset to default (ex. `?set reset` vs. `?set reset IgnoreLargeTimes`).
 
 #
-### Configurable Server Settings
+## Configurable Server Settings
 >Here are all of Table BOT's configurable server settings. Keep in mind that much of these settings are *defaults*, meaning they can be overridden by individual tablers. The defaults just allow for a better experience for those who don't want to manually override Table BOT's factory defaults by including the specific parameters for each table every time.
 
 ##### `IgnoreLargeTimes` 
