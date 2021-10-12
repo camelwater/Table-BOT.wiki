@@ -12,7 +12,7 @@ Lists your server prefixes. Default server prefixes are `?` and `!`. Each server
 ```
 ex. `?prefix add >` - adds `>` as a server prefix that Table BOT will respond to
 
-Set, add, and remove server prefixes with this command. `set` sets your server prefix to what you input, erasing all other prefixes. Essentially, use this if you want to quickly set only one prefix. `add` is pretty self-explanatory, you can add up to 5 custom prefixes. `remove` is also self-explanatory, but if you decide to remove all your prefixes, you must use Table BOT's mention as a prefix. `reset` resets your server prefixes to default (you do not have to provide the `prefix` parameter).
+Set, add, and remove server prefixes with this command. `set` sets your server prefix to what you input, erasing all other prefixes. Essentially, use this if you want to quickly set only one prefix. `add` is pretty self-explanatory: you can add up to 5 custom prefixes. `remove` is also self-explanatory, but if you decide to remove all your prefixes, you must use Table BOT's mention as a prefix. `reset` resets your server prefixes to default (you do not have to provide the `prefix` parameter).
 
 #
 
