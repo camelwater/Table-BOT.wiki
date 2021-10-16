@@ -9,9 +9,9 @@ This command is used to set the DC status of a player to either on/during or off
 #
 
 ```
-?editplacec [raceNum] [playerNum] [position]
+?editplacement [raceNum] [playerNum] [position]
 ```
-ex. `?editplace 2 5 3` - edits player 5's race 2 position to 3rd
+ex. `?editplacement 2 5 3` - edits player 5's race 2 position to 3rd
 
 Use this command to correct incorrect placements. This is most commonly necessary if 2 or more races have the exact same finish time. Check your results screen against the table's results, as again, your results screen will always be correct.
 #
