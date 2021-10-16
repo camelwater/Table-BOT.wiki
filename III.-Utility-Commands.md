@@ -3,7 +3,7 @@
 ```
 ?edit [playerNum] [gpNum] [score]
 ```
-ex.
+ex. `?edit 2 1 +15` - adds 15 points to player 2's GP 1 score
 
 #
 
@@ -13,7 +13,7 @@ ex.
 ```
 ?unpen [playerNum] [pen]
 ```
-ex.
+ex. `?pen 2 5` - adds a -5 penalty to player 2
 
 #
 
@@ -23,62 +23,62 @@ ex.
 ```
 ?teamunpen [teamName|teamNum] [pen]
 ```
-ex.
+ex. `?teampen Hello 20` - adds a -20 penalty to team "Hello"
 
 #
 
 ```
 ?removerace (raceNum=lastRace)
 ```
-ex.
+ex. `?removerace 3` - removes race 3 from the table
 
 #
 
 ```
 ?mergeroom [rxx|<miiName>,...]
 ```
-ex.
+ex. `?mergeroom r1234567` - merges room r1234567 with the current room
 
 #
 
 ```
 ?sub [subOutNum] [subOutRacesPlayed] [subInNum]
 ```
-ex.
+ex. `?sub 2 4 13` - substitutes player 13 for player 2 after 4 races played
 
 #
 ```
 ?editsub [playerNum] [races] [in|out] (outIndex=last)
 ```
-ex.
+ex. `?sub 3 5 out` - changes the races played for player 3's subbed-out player to 5
 
 #
 
 ```
 ?changename [playerNum] [name]
 ```
-ex.
+ex. `?changename 2 H` - changes player 2's name to "H"
 
 #
 
 ```
 ?changetag [playerNum] [tag]
 ```
-ex.
+ex. `?changetag 5 Z` - changes player 5's tag to "Z"
 
 #
 
 ```
 ?edittag [tagName|tagNum] [tag]
 ```
-ex.
+ex. `?edittag Helo Hello` - edits tag "Helo" to "Hello"
 
 #
 
 ```
 ?tags [tag] [<playerNum>,...]
 ```
-ex.
+ex. `?tags Z 1 2 / B 3 4` - edits players 1 and 2 tags to "Z" and players 3 and 4 tag to "B"
 
 #
 
@@ -88,14 +88,14 @@ ex.
 ```
 ?graph [graphChoice]
 ```
-ex.
+ex. `?style default` - changes the table's style/theme to the default
 
 #
 
 ```
 ?showlargetimes [yes|no]
 ```
-ex.
+ex. `?showlargetimes yes` - enables large finish time warnings
 
 #
 
@@ -105,7 +105,7 @@ ex.
 ```
 ?redo (all)
 ```
-ex.
+ex. `?undo` - undoes the last table modification
 
 #
 
